@@ -76,12 +76,41 @@
            Publication title
         ========================================================= */
 
-        .paper-title {
-            font-weight: 600;
-            color: #0f172a;
+        .paper-list {
+            list-style: disc outside;
+            padding-inline-start: 1.25rem;
+        }
 
+        .publication-item + .publication-item {
+            margin-top: 1.5rem;
+        }
+
+        .publication-item::marker {
+            color: #64748b;
+            font-size: 0.85em;
+        }
+
+        .paper-heading {
+            font-size: 1.0625rem;
+            line-height: 1.6;
+        }
+
+        .paper-details {
+            margin-top: 0.25rem;
+            font-size: 0.9375rem;
+            line-height: 1.6;
+        }
+
+        .working-notes {
+            list-style: circle outside;
+            padding-inline-start: 1.25rem;
+            color: #475569;
+        }
+
+        .paper-title {
+            font-weight: 400;
+            color: #0f172a;
             text-decoration: underline;
-            text-decoration-thickness: 1px;
             text-underline-offset: 3px;
         }
 
@@ -114,31 +143,11 @@
             color: #334155;
         }
 
-        /*
-           Coauthor links look exactly like normal text.
-           They are clickable but have no color or underline.
-        */
-
-        .coauthor-link {
-            color: inherit;
-            text-decoration: none;
-            font-weight: inherit;
-            cursor: pointer;
-        }
-
-        .coauthor-link:visited {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        .coauthor-link:hover {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        .coauthor-link:active {
-            color: inherit;
-            text-decoration: none;
+        main a[href] {
+            color: #1d4ed8;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
         }
 
 
@@ -148,7 +157,7 @@
 
         .paper-link {
             color: #1d4ed8;
-            font-size: 0.9rem;
+            font-size: inherit;
 
             text-decoration: underline;
             text-underline-offset: 2px;
@@ -163,7 +172,7 @@
             font-family: inherit;
         }
 
-        .paper-link:hover {
+        button.paper-link:hover {
             color: #be123c;
         }
 
@@ -249,42 +258,32 @@
             Publications
         </h3>
 
-        <div class="space-y-8">
+        <ul class="paper-list">
 
 
             <!-- =====================================================
                  1. Short Videos
             ====================================================== -->
 
-            <div class="publication-item">
+            <li class="publication-item">
 
-                <p class="text-[17px] leading-8 text-slate-800">
+                <p class="paper-heading">
 
-                    <span class="paper-title">
-                        The Effect of Short Videos on Obesity:
-                        Evidence from China
-                    </span>,
+                    <span class="paper-title">The Effect of Short Videos on Obesity: Evidence from China</span>,
 
-                    <span class="coauthor">
-                        with
+                    <span class="coauthor">with
 
                         <a
                             href="https://bs.scu.edu.cn/kuaijixue/202201/7758.html"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="coauthor-link"
-                        >
-                            Qi Wang
-                        </a>
-                    </span>,
+                        >Qi Wang</a></span>
+                </p>
+                <p class="paper-details">
+                    <span class="journal">Economics &amp; Human Biology</span>,
 
-                    <span class="journal">
-                        Economics &amp; Human Biology
-                    </span>,
-
-                    <span class="year">
-                        2026
-                    </span>.
+                    <span class="year">2026</span>.
 
                     <a
                         href="publications/Chen和Wang-2026-The effect of short videos on obesity.pdf"
@@ -318,7 +317,7 @@
   year    = {2026}
 }</pre>
 
-            </div>
+            </li>
 
 
 
@@ -326,26 +325,20 @@
                  2. E-Commerce
             ====================================================== -->
 
-            <div class="publication-item">
+            <li class="publication-item">
 
-                <p class="text-[17px] leading-8 text-slate-800">
+                <p class="paper-heading">
 
-                    <span class="paper-title">
-                        E-Commerce into Rural:
-                        A Catalyst for Agricultural Mechanization in China
-                    </span>,
+                    <span class="paper-title">E-Commerce into Rural: A Catalyst for Agricultural Mechanization in China</span>,
 
-                    <span class="coauthor">
-                        with
+                    <span class="coauthor">with
 
                         <a
                             href="https://bs.scu.edu.cn/guanlikexue/201909/5763.html"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="coauthor-link"
-                        >
-                            Zhiyi Meng
-                        </a>
+                        >Zhiyi Meng</a>
 
                         and
 
@@ -354,18 +347,12 @@
                             target="_blank"
                             rel="noopener noreferrer"
                             class="coauthor-link"
-                        >
-                            Qi Wang
-                        </a>
-                    </span>,
+                        >Qi Wang</a></span>
+                </p>
+                <p class="paper-details">
+                    <span class="journal">Review of Development Economics</span>,
 
-                    <span class="journal">
-                        Review of Development Economics
-                    </span>,
-
-                    <span class="year">
-                        2026
-                    </span>.
+                    <span class="year">2026</span>.
 
                     <a
                         href="publications/Chen 等 - 2026 - E-Commerce Into Rural A Catalyst for Agricultural Mechanization in China.pdf"
@@ -397,7 +384,7 @@
   year    = {2026}
 }</pre>
 
-            </div>
+            </li>
 
 
 
@@ -405,26 +392,18 @@
                  3. Fintech
             ====================================================== -->
 
-            <div class="publication-item">
+            <li class="publication-item">
 
-                <p class="text-[17px] leading-8 text-slate-800">
+                <p class="paper-heading">
 
-                    <span class="paper-title">
-                        Fintech and Intergenerational Mobility:
-                        Evidence from Digital Finance Development in China
-                    </span>,
+                    <span class="paper-title">Fintech and Intergenerational Mobility: Evidence from Digital Finance Development in China</span>,
 
-                    <span class="coauthor">
-                        Solo Author
-                    </span>,
+                    <span class="coauthor">Solo Author</span>
+                </p>
+                <p class="paper-details">
+                    <span class="journal">Structural Change and Economic Dynamics</span>,
 
-                    <span class="journal">
-                        Structural Change and Economic Dynamics
-                    </span>,
-
-                    <span class="year">
-                        2025
-                    </span>.
+                    <span class="year">2025</span>.
 
                     <a
                         href="publications/Chen - 2025 - Fintech and absolute intergenerational mobility Evidence from digital finance development in China.pdf"
@@ -458,7 +437,7 @@
   year    = {2025}
 }</pre>
 
-            </div>
+            </li>
 
 
 
@@ -466,26 +445,18 @@
                  4. Digital Learning
             ====================================================== -->
 
-            <div class="publication-item">
+            <li class="publication-item">
 
-                <p class="text-[17px] leading-8 text-slate-800">
+                <p class="paper-heading">
 
-                    <span class="paper-title">
-                        Does Adult Digital Learning Pay Off?
-                        The Impact on Labor Market Returns
-                    </span>,
+                    <span class="paper-title">Does Adult Digital Learning Pay Off? The Impact on Labor Market Returns</span>,
 
-                    <span class="coauthor">
-                        with Wei Lei
-                    </span>,
+                    <span class="coauthor">with Wei Lei</span>
+                </p>
+                <p class="paper-details">
+                    <span class="journal">Review of Income and Wealth</span>,
 
-                    <span class="journal">
-                        Review of Income and Wealth
-                    </span>,
-
-                    <span class="year">
-                        2025
-                    </span>.
+                    <span class="year">2025</span>.
 
                     <a
                         href="publications/Lei和Chen - 2025 - Does Adult Digital Learning Pay Off The Impact on Labor Market Returns.pdf"
@@ -519,10 +490,10 @@
   year    = {2025}
 }</pre>
 
-            </div>
+            </li>
 
 
-        </div>
+        </ul>
 
     </section>
 
@@ -538,53 +509,37 @@
             Working Papers
         </h3>
 
-        <div class="space-y-7">
+        <ul class="paper-list">
 
 
             <!-- Working Paper 1 -->
 
-            <div class="publication-item">
+            <li class="publication-item">
 
-                <p class="text-[17px] leading-8 text-slate-800">
+                <p class="paper-heading">
 
-                    <span class="paper-title">
-                        School Consolidation
-                    </span>,
+                    <span class="paper-title">School Consolidation</span>,
 
-                    <span class="coauthor">
-                        with
+                    <span class="coauthor">with
                         <a
                             href="https://www.haolunxu.xyz"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="coauthor-link"
-                        >
-                            Haolun Xu
-                        </a>
-                         
-                    </span>.
-
-                    <span class="paper-note">
-                        
-                    </span>
+                        >Haolun Xu</a></span>.
 
                 </p>
                 <!-- Additional information -->
-                <ul class="mt-2 ml-6 list-disc text-[14px] leading-6 text-slate-600">
-                <li>
-                    Draft coming soon.
-                </li>
-                <li>
-                    Presented at the CUHK Summer School of Asia in the Global Economy, the 25th China Economics Annual Conference, and the 12th International Workshop on Regional, Urban, and Spatial Economics.
-                </li>
-
+                <ul class="paper-details working-notes">
+                    <li>Draft coming soon.</li>
+                    <li>Presented at the CUHK Summer School of Asia in the Global Economy, the 25th China Economics Annual Conference, the 12th International Workshop on Regional, Urban, and Spatial Economics, and the 2026 China Young Economists Forum.</li>
                 </ul>
 
 
-            </div>
+            </li>
 
 
-        </div>
+        </ul>
 
     </section>
 
